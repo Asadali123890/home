@@ -1,0 +1,65 @@
+*{
+    padding-top:  5px;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans';
+    color: rgb(0, 0, 0);
+    
+}
+.hero{
+ background-image: url(Chandeliers-To-Showcase-A-Grand-Design-In-Hall_0_1200.jpg.webp);
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      font-size: 60px;
+      margin-top: 20px;
+ }
+
+.hero_img{
+    margin-left: 20px;
+    float: left;
+    border-radius: 50% 50% 0% 0%;
+    height: 500px;
+    width: 500px;
+    padding-top: 30px;
+ }
+
+ button{
+    font-size: 30px;
+    margin-left: 30px;
+    background-color: antiquewhite;
+    border: solid rgb(0, 0, 0) 2px;
+ }
+.logo a{
+    justify-content: space-between;
+    margin: 78px;
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+ }
+body{
+    background-color: rgb(163, 141, 112);
+ }
+ .hero-text{
+    margin-left: 700px;
+    padding-right: 120px;
+    font-size: 20px;
+    padding-top: 80px;  
+ }
+.hero-button{
+      margin-left: 180px;
+      margin-top:  13px;
+      background-color: antiquewhite;
+ }
+ a:hover{
+   color: rgb(0, 247, 255);
+ }
+
+
+
